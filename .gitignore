@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Generated outputs (re-created by the scripts)
+**/results/
+**/Figures/
+**/figures/
+**/01_Preprocessing/*.npy
+**/01_Preprocessing/*.json
+statistical_model/*RESULTS*.txt
+predictions*.csv
+
+# Training side-products
+catboost_info/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Office lock files
+~$*
