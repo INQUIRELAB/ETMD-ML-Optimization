@@ -139,34 +139,15 @@ Notes:
 - `run_optimization.py` evaluates three salinities per scale and can take several hours on a laptop. Completed scenarios are skipped when it is re-run.
 - Figures are saved as PNG and editable SVG.
 
-### Predicting new operating points
-
-After steps 1 and 2:
-
-```bash
-# single operating point
-python predict.py --scale lab   --S 50  --V 0.0167 --P 45 --L 5
-python predict.py --scale large --S 110 --V 0.02   --P 50 --L 50
-
-# batch prediction from a CSV with columns S, V, P, L
-python predict.py --scale lab --csv examples/lab_scale_input.csv --out predictions.csv
-```
-
-Training ranges: laboratory scale *S* 0–100 g/L, *V* 0.0083–0.3333 m/s, *P* 10–60 kW/m², *L* 1–5 cm; large scale *S* 0–250 g/L, *V* 0.01–0.05 m/s, *P* 10–50 kW/m², *L* 50–150 cm. The script prints a warning for inputs outside these ranges.
-
 ## Data
 
 `data/ETMD_CFD_Dataset.xlsx` contains the CFD simulation results used for training. There is one sheet per module (106 cases each), with the four operating inputs and the four responses (*J*, HUE, *R*, *T*<sub>m</sub>).
 
 `data/external_validation/` contains experimental ETMD measurements from Zuo et al., which are used only for the transferability comparison. Please cite the original publication if you use them.
 
-## Acknowledgement
-
-This material is based upon work supported by the National Science Foundation under grant number 2218070.
-
 ## Contact
 
-- Ngoc T. Bui: ngoctbui21@ou.edu
+- Danial Ebrahimzadeh: danial.ebrahimzadeh@ou.edu
 - Yaser M. Banad: bana@ou.edu
 
 The University of Oklahoma, Norman, OK, USA.
